@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "recht-plugins",
+  "description": "Persönliche Auswahl aus Klotzkette German Legal Skills (github.com/Klotzkette/claude-fuer-deutsches-recht), täglich synchronisiert.",
+  "owner": {
+    "name": "djsvntec"
+  },
+  "version": "445.35.3",
+  "plugins": [
+    {
+      "name": "fachanwalt-urheber-medienrecht",
+      "source": "./fachanwalt-urheber-medienrecht",
+      "description": "Plugin Fachanwalt für Urheber- und Medienrecht. UrhG UWG KUG Recht am eigenen Bild Presserecht Persönlichkeitsrecht Medienstaatsvertrag. Schnittstellen Plugin gewerblicher-rechtsschutz verlagsredaktion kanzlei-allgemein.",
+      "version": "445.36.9",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    },
+    {
+      "name": "fachanwalt-miet-wohnungseigentumsrecht",
+      "source": "./fachanwalt-miet-wohnungseigentumsrecht",
+      "description": "Miet- und Wohnungseigentumsrecht für Wohnraum, Gewerberaum, Betriebskosten und Hausverwaltung: Verträge, Beschlüsse, Mängel, Beweise, Fristen und Rechtsschutz in zusammenhängenden Arbeitswegen bearbeiten.",
+      "version": "445.36.9",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    },
+    {
+      "name": "solo-selbststaendige-praxis",
+      "source": "./solo-selbststaendige-praxis",
+      "description": "Praxisplugin für Solo-Selbstständige in Deutschland: Start, Anmeldung, Steuern, Verträge, Rechnungen, Datenschutz, Statusfeststellung, KSK, Versicherungen, Zahlungsausfall, Krise, Wachstum und Alltag ohne juristische Überforderung.",
+      "version": "445.36.9",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    },
+    {
+      "name": "datenschutzrecht",
+      "source": "./datenschutzrecht",
+      "description": "DSGVO/BDSG/TDDDG – PIA/DPIA, AVV-Review, Auskunft Art. 15, Datenpanne Art. 33/34, Drittlandstransfer Art. 44 ff. inkl. US-Transfer, DPF, SCC, TIA, Behördenpaket und Brückenskills zur Sanktionsverteidigung.",
+      "version": "445.36.9",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    },
+    {
+      "name": "fachanwalt-gewerblicher-rechtsschutz",
+      "source": "./fachanwalt-gewerblicher-rechtsschutz",
+      "description": "Plugin Fachanwalt für gewerblichen Rechtsschutz nach FAO § 14k. MarkenG. DesignG. UWG. PatG GebrMG. UrhG-Bezuege. Markenanmeldung DPMA EUIPO. UWG-Abmahnung §§ 8 ff. UWG. Designverletzung. Einstweilige Verfügung Verletzungsklage Lizenzanaloger Schadensersatz.",
+      "version": "445.36.9",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    },
+    {
+      "name": "agb-recht-pruefer",
+      "source": "./agb-recht-pruefer",
+      "description": "Gigantischer AGB-Rechtsprüfer und Klausel-Entwerfer für deutsches Recht: §§ 305 bis 310 BGB, UKlaG, B2C/B2B, Branchen-AGB, Redlining, Klauselrisiko und rechtssichere Entwurfsworkflows.",
+      "version": "445.36.9",
+      "author": {
+        "name": "Klotzkette",
+        "email": "39582916+Klotzkette@users.noreply.github.com"
+      }
+    }
+  ]
+}

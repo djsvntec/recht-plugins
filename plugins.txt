@@ -1,0 +1,9 @@
+# Plugins aus Klotzkette/claude-fuer-deutsches-recht, die in diese Sammlung übernommen werden.
+# Ein Name pro Zeile, genau wie der Ordnername im Original-Repository.
+# Neues Plugin hinzufügen: Namen hier eintragen. Die tägliche Synchronisierung holt es beim nächsten Lauf.
+fachanwalt-urheber-medienrecht
+fachanwalt-miet-wohnungseigentumsrecht
+solo-selbststaendige-praxis
+datenschutzrecht
+fachanwalt-gewerblicher-rechtsschutz
+agb-recht-pruefer
